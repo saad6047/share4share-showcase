@@ -12,7 +12,7 @@ Share4Share brings creator discovery and collaboration into one workflow. Creato
 
 ## My contribution
 
-I'm **Saad Shakeel**, the Full-Stack Software Engineer behind [SaadStack](https://www.saadstack.net). I built Share4Share end to end, covering product architecture and the frontend, backend, and platform operations.
+I'm **Saad Shakeel**, a Full-Stack Software Engineer. [SaadStack](https://www.saadstack.net) is my personal portfolio. I built Share4Share end to end, covering product architecture and the frontend, backend, and platform operations.
 
 - Creator discovery and audience-fit matching.
 - Structured collaboration requests and proof-of-fulfillment flows.
